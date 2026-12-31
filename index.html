@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تسجيل المنخرطين - الهلال الأحمر</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f4f7;
+  margin: 0;
+  padding: 20px;
+}
+.container {
+  max-width: 500px;
+  margin: 25px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 3px 15px #ddd;
+}
+h2 {
+  text-align: center;
+  color: #c62828;
+}
+label {
+  display: block;
+  margin-top: 16px;
+  font-weight: bold;
+}
+input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  margin-top: 7px;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+}
+.interest {
+  margin: 12px 0;
+}
+.interest input {
+  width: auto;
+}
+button {
+  width: 100%;
+  background: #c62828;
+  color: white;
+  border: 0;
+  padding: 14px;
+  border-radius: 8px;
+  margin-top: 22px;
+  font-size: 17px;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<h2>الهلال الأحمر الجزائري</h2>
+<h3 style="text-align:center">استمارة تسجيل المنخرطين</h3>
+
+<form id="registerForm">
+<label>الاسم واللقب</label>
+<input id="name" required>
+
+<label>تاريخ الميلاد</label>
+<input id="birth" type="date" required>
+
+<label>رقم الهاتف</label>
+<input id="phone" type="tel" required>
+
+<label>مجالات الاهتمام</label>
+
+<div class="interest">
+<input type="checkbox" name="interest" value="الإسعافات الأولية"> الإسعافات الأولية
+</div>
+<div class="interest">
+<input type="checkbox" name="interest" value="التبرع بالدم"> التبرع بالدم
+</div>
+<div class="interest">
+<input type="checkbox" name="interest" value="العمل الخيري والإنساني"> العمل الخيري والإنساني
+</div>
+<div class="interest">
+<input type="checkbox" name="interest" value="الإعلام والاتصال"> الإعلام والاتصال
+</div>
+<div class="interest">
+<input type="checkbox" name="interest" value="المجال الاجتماعي"> المجال الاجتماعي
+</div>
+
+<button type="submit">إرسال طلب التسجيل</button>
+</form>
+</div>
+</body>
+</html>
